@@ -1,0 +1,18 @@
+# Скомпилированные Java классы
+*.class
+
+# Резервные копии Visual Paradigm
+*.vpp.bak_*
+*.vpp.lck
+
+# Файлы блокировки
+*.lck
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Временные файлы
+*.tmp
+*.bak
