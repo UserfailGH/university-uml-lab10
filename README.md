@@ -22,9 +22,31 @@ UML-модель системы "Университетская информац
 - `diagrams/` — файлы Visual Paradigm (.vpp)
 - `screenshots/` — скриншоты диаграмм и выполнения программы
 
+## 1. Диаграмма классов
+Статическая модель предметной области: 10 классов, 7 связей (2 композиции и 5 ассоциаций), 3 наследования. Типы приведены в соответствие с кодом через обратный инжиниринг.
+
+![Диаграмма классов](screenshots/class_diagram.png)
+
+## 2. Use Case Diagram
+Диаграмма прецедентов: 3 актёра, 7 прецедентов, наследование актёров (Преподаватель → Научный сотрудник).
+
+![Use Case Diagram](screenshots/use_case_diagram.png)
+
+## 3. Sequence Diagram
+Диаграмма последовательностей для сценария «Преподаватель ведёт курс»: 4 объекта, 8 сообщений. Имена сообщений соответствуют методам из диаграммы классов.
+
+![Sequence Diagram](screenshots/sequence_diagram.png)
+
+## 4. State Machine Diagram
+Диаграмма состояний жизненного цикла проекта: 4 состояния, 4 перехода.
+
+![State Machine Diagram](screenshots/state_machine_diagram.png)
+
 ## Результат выполнения программы
 University has 2 employees.
 Faculty: Faculty of Computer Science, Dean: Dr. Smith
 Dr. Johnson is researching in Artificial Intelligence
 Dr. Johnson is teaching courses.
 Teaching: Intro to AI (4 hrs/week)
+
+![Результат выполнения программы](screenshots/execuation_result..png)
